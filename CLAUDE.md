@@ -17,6 +17,10 @@
   decisions and get them confirmed before writing code.
 
 ## Build and test
+- Package `ForgeCore` is `Sources/Forge{Geometry,Kernel,Sketch,Document,Render,IO}`,
+  tested in `Tests/` (`ForgeRender` has no tests yet); the iPad app is in `App/`.
+- `xcodegen generate` also writes `App/ForgeCAD/Info.plist`. Don't commit it.
+- Blank white screen on launch: follow `docs/DEBUGGING-BLANK-SCREEN.md`.
 - `swift build` works with Command Line Tools. `swift test` and the iPad app
   need full Xcode; on a machine without it, CI is the gate — check **both**
   jobs (macOS package tests, iOS package + app build) before reporting green.
